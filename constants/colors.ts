@@ -1,0 +1,41 @@
+const tintColor = "#4A90E2";
+const accentColor = "#F5A623";
+
+export default {
+  light: {
+    text: "#333333",
+    background: "#FFFFFF",
+    card: "#F8F8F8",
+    tint: tintColor,
+    accent: accentColor,
+    tabIconDefault: "#CCCCCC",
+    tabIconSelected: tintColor,
+    border: "#EEEEEE",
+    notification: "#FF3B30",
+    success: "#34C759",
+    error: "#FF3B30",
+    warning: "#FFCC00",
+    info: "#5AC8FA",
+    placeholder: "#AAAAAA",
+    inactive: "#DDDDDD",
+    overlay: "rgba(0, 0, 0, 0.5)",
+  },
+  dark: {
+    text: "#FFFFFF",
+    background: "#121212",
+    card: "#1E1E1E",
+    tint: tintColor,
+    accent: accentColor,
+    tabIconDefault: "#777777",
+    tabIconSelected: tintColor,
+    border: "#333333",
+    notification: "#FF453A",
+    success: "#30D158",
+    error: "#FF453A",
+    warning: "#FFD60A",
+    info: "#64D2FF",
+    placeholder: "#777777",
+    inactive: "#444444",
+    overlay: "rgba(0, 0, 0, 0.7)",
+  },
+};
